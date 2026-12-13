@@ -8,5 +8,7 @@
 - [Жизненный цикл фото доставки и открытые вопросы](docs/research/delivery-photo.md)
 - [Сравнение архитектурных вариантов](docs/decisions/0001-integration-options.md)
 - [План динамической диагностики](docs/research/diagnostics.md)
+- [Физические наблюдения за сканером](docs/research/scanner-observations.md)
+- [Сравнение открытых проектов Android](docs/research/camera-projects.md)
 
 В этой ветке опубликованы собственные выводы и скрипты. Материалы с устройства, исходные APK, декомпиляция и сырые результаты инструментов хранятся отдельно. Для Windows используется [Get-MagistralSnapshot.ps1](scripts/Get-MagistralSnapshot.ps1), для локальной проверки APK — [audit-apks.sh](scripts/audit-apks.sh).
